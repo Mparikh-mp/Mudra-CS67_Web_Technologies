@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS67 Portfolio | Mudra Parikh</title>
+  <meta name="description" content="CS67 Web Technologies coursework portfolio for Mudra Parikh." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="theme-pastel">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">MP</div>
+        <div class="brand-text">
+          <strong>Mudra Parikh</strong>
+          <span>CS67 Web Technologies — Portfolio Submission</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="toggleTheme" type="button" aria-pressed="false" title="Toggle theme">Theme</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#testing">Testing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO / About -->
+    <section class="hero" id="about">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Professional portfolio built for CS67 Web Technologies</h1>
+          <p>This portfolio demonstrates core front-end skills using HTML, CSS, and JavaScript, with interactive features to highlight coursework evidence.</p>
+          <div class="pills">
+            <span class="pill">Semantic HTML</span>
+            <span class="pill">Responsive CSS</span>
+            <span class="pill">Modal UI</span>
+            <span class="pill">Theme Toggle</span>
+            <span class="pill">Validation</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#showcase">View Showcase</a>
+            <a class="btn ghost" href="#contact">Open Contact</a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <h2>Profile Summary</h2>
+          <p>I am Mudra Parikh. This portfolio is visually structured for clarity, highlighting interactive front-end skills and coursework mapping.</p>
+          <div class="mini-grid">
+            <div class="mini-item"><strong>Design goal</strong><span>Professional, clear, coursework-focused</span></div>
+            <div class="mini-item"><strong>Interaction goal</strong><span>Modal + toggles for demonstration</span></div>
+            <div class="mini-item"><strong>Assessment goal</strong><span>Mapping to CS67 outcomes</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="section" id="showcase">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Showcase (Modal Demonstration)</h2>
+            <p class="lead">Click each card to see details implemented in JavaScript to demonstrate DOM manipulation, theme switching, and validation.</p>
+          </div>
+          <div class="toggle-box">
+            <span class="toggle-label">UI Preview</span>
+            <button class="toggle-btn" id="togglePreview" type="button" aria-pressed="false">Switch view</button>
+          </div>
+        </div>
+
+        <div class="preview" id="preview">
+          <div class="preview-card before" id="beforeView">
+            <h3>Before (basic layout)</h3>
+            <p>Simple layout without interactive enhancements or structured content mapping.</p>
+          </div>
+          <div class="preview-card after" id="afterView" hidden>
+            <h3>After (improved layout)</h3>
+            <p>Structured sections, gradient theme, and interactive elements with modal demonstration.</p>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Modal Feature: Project Details</h3>
+            <p>Clicking opens a modal demonstrating dynamic content using JavaScript events and accessibility compliance.</p>
+            <button class="btn small" type="button" data-modal-title="Project Modal" data-modal-body="This modal demonstrates DOM manipulation, user feedback, and structured evidence for CS67 assessment.">Open Details</button>
+          </article>
+
+          <article class="card">
+            <h3>Theme Toggle: Pastel ↔ Deep</h3>
+            <p>Toggle demonstrates dynamic class switching, showing design adaptability for readability and user preference.</p>
+            <button class="btn small" type="button" data-modal-title="Theme Toggle" data-modal-body="The theme toggle switches body classes between pastel and deep themes for evidence of interactive UI.">Open Details</button>
+          </article>
+
+          <article class="card">
+            <h3>Validation: Contact Form</h3>
+            <p>Form validation using JavaScript demonstrates input checking, conditional logic, and user feedback for coursework evidence.</p>
+            <button class="btn small" type="button" data-modal-title="Form Validation" data-modal-body="Name, email, and message are validated; success and error messages show conditional rendering and UX feedback.">Open Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSEWORK -->
+    <section class="section soft" id="coursework">
+      <div class="wrap">
+        <h2>Coursework Evidence</h2>
+        <p class="lead">Shows how each feature maps to CS67 assessment criteria.</p>
+        <div class="grid2">
+          <div class="panel"><h3>Semantic HTML</h3><p>Clean headings, sections, and labelled content for accessibility and clarity.</p></div>
+          <div class="panel"><h3>Responsive CSS</h3><p>Grid layouts, media queries, and gradient themes create a modern responsive interface.</p></div>
+          <div class="panel"><h3>JavaScript Interaction</h3><p>Modal, preview toggle, theme switching, and validation provide evidence of DOM manipulation.</p></div>
+          <div class="panel"><h3>Assessment Mapping</h3><p>Each section clearly demonstrates skills required for CS67 coursework marking and viva explanation.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTING -->
+    <section class="section" id="testing">
+      <div class="wrap">
+        <h2>Testing Summary</h2>
+        <p class="lead">Testing focuses on responsiveness, interaction behaviour, and validation states.</p>
+        <div class="grid3">
+          <div class="panel"><h3>Responsive Checks</h3><p>Layouts verified on desktop and mobile using browser tools; no horizontal scrolling.</p></div>
+          <div class="panel"><h3>Interaction Checks</h3><p>Modal open/close, theme toggle, and preview switch tested for reliability.</p></div>
+          <div class="panel"><h3>Validation Checks</h3><p>Form validation tested with empty fields, invalid email, and short messages; success messages verified.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section soft" id="contact">
+      <div class="wrap">
+        <h2>Contact (Client-Side Validation)</h2>
+        <p class="lead">Demonstrates form validation using JavaScript for coursework purposes.</p>
+        <form class="form" id="form" novalidate>
+          <div class="row2">
+            <div class="field"><label for="name">Name</label><input id="name" type="text" autocomplete="name" /><small class="err" id="nameErr"></small></div>
+            <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" /><small class="err" id="emailErr"></small></div>
+          </div>
+          <div class="field"><label for="msg">Message</label><textarea id="msg" rows="5"></textarea><small class="err" id="msgErr"></small></div>
+          <button class="btn" type="submit">Validate</button>
+          <p class="status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>© Mudra Parikh | CS67 Web Technologies</span>
+      <a href="#about">Back to top</a>
+    </div>
+  </footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
